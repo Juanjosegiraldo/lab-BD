@@ -1,0 +1,13 @@
+# Local credentials - never commit these
+.env
+*.env
+!.env.example
+
+# SQL client leftovers
+.psql_history
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
